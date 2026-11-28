@@ -1,3 +1,8 @@
 {
-  "recommendations": ["FrankMcDonald.resview", "bradlc.vscode-tailwindcss"]
+  "recommendations": [
+    "FrankMcDonald.resview",
+    "bradlc.vscode-tailwindcss",
+    "esbenp.prettier-vscode",
+    "oxc.oxc-vscode"
+  ]
 }

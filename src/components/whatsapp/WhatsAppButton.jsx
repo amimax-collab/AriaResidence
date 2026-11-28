@@ -1,8 +1,31 @@
-const message = encodeURIComponent('Hello Aria Residence, I found your homepage and would like to know more about your residences and booking.')
+const message = encodeURIComponent(
+  'Hello Aria Residence, I found your homepage and would like to know more ' +
+    'about your residences and booking.',
+)
 const whatsappNumber = '2349026851735'
 
+/**
+ * Renders a floating Aria Residence WhatsApp link.
+ * Takes no arguments.
+ * @returns {JSX.Element} Rendered React element.
+ */
 export default function WhatsAppButton() {
-  return <a href={`https://wa.me/${whatsappNumber}?text=${message}`} target="_blank" rel="noreferrer" aria-label="Message Aria Residence on WhatsApp" className="fixed bottom-5 right-5 z-30 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition duration-300 hover:-translate-y-1 hover:bg-[#1fb957]">
-    <svg aria-hidden="true" viewBox="0 0 16 16" className="h-8 w-8 fill-current" fillRule="evenodd" clipRule="evenodd"><path d="M11.665 9.588c-.2-.1-1.177-.578-1.36-.644-.182-.067-.315-.1-.448.1-.132.197-.514.643-.63.775-.116.13-.232.14-.43.05-.2-.1-.842-.31-1.602-.99-.592-.53-.99-1.18-1.107-1.38-.116-.2-.013-.31.087-.41.09-.09.2-.23.3-.35.098-.12.13-.2.198-.33.066-.14.033-.25-.017-.35-.05-.1-.448-1.08-.614-1.47-.16-.39-.325-.34-.448-.34-.115-.01-.248-.01-.38-.01-.134 0-.35.05-.532.24-.182.2-.696.68-.696 1.65s.713 1.91.812 2.05c.1.13 1.404 2.13 3.4 2.99.476.2.846.32 1.136.42.476.15.91.13 1.253.08.383-.06 1.178-.48 1.344-.95.17-.47.17-.86.12-.95-.05-.09-.18-.14-.38-.23M8.04 14.5h-.01c-1.18 0-2.35-.32-3.37-.92l-.24-.143-2.5.65.67-2.43-.16-.25c-.66-1.05-1.01-2.26-1.01-3.506 0-3.63 2.97-6.59 6.628-6.59 1.77 0 3.43.69 4.68 1.94 1.25 1.24 1.94 2.9 1.94 4.66-.003 3.63-2.973 6.59-6.623 6.59M13.68 2.3C12.16.83 10.16 0 8.03 0 3.642 0 .07 3.556.067 7.928c0 1.397.366 2.76 1.063 3.964L0 16l4.223-1.102c1.164.63 2.474.964 3.807.965h.004c4.39 0 7.964-3.557 7.966-7.93 0-2.117-.827-4.11-2.33-5.608"/></svg>
-  </a>
+  return (
+    <a
+      href={`https://wa.me/${whatsappNumber}?text=${message}`}
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Message Aria Residence on WhatsApp"
+      className={`
+            fixed bottom-5 right-5 z-30 flex h-14 w-14 items-center
+            justify-center rounded-full bg-[#25D366] text-white shadow-lg
+            transition duration-300 hover:-translate-y-1 hover:bg-[#1fb957]
+          `}
+    >
+      <svg aria-hidden="true" viewBox="0 0 24 24" className="h-8 w-8 fill-current">
+        <path d="M20 3.9A10 10 0 0 0 3.7 18L2 22l4.2-1.1A10 10 0 1 0 20 3.9Zm-8 16.2a8 8 0 0 1-4.1-1.1l-.3-.2-2.5.7.7-2.4-.2-.3A8 8 0 1 1 12 20.1Z" />
+        <path d="M8.2 7.5c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4s-.9.9-.9 2.1 1 2.4 1.1 2.6 2 3.2 5 4.4c2.5 1 3 .8 3.5.8s1.6-.7 1.8-1.4.2-1.3.1-1.4-.3-.2-.6-.4l-1.9-.9c-.3-.1-.5-.2-.7.2s-.8.9-.9 1-.3.1-.6 0a8 8 0 0 1-2.8-1.8 8 8 0 0 1-2-2.4c-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6Z" />
+      </svg>
+    </a>
+  )
 }

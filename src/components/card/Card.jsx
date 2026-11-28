@@ -1,6 +1,6 @@
 const cardVariants = {
-  default: 'rounded-2xl border border-black/10 bg-white',
-  plain: 'border-0 bg-white',
+  default: 'rounded-2xl border border-brand/15 bg-surface',
+  plain: 'border-0 bg-surface',
 }
 
 /**

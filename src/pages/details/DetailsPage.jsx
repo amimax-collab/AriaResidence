@@ -1,4 +1,5 @@
 import DatePicker from '../../components/date-picker/DatePicker'
+import RoomGallery from '../../components/room-gallery/RoomGallery'
 import { amenityGroups, formatNaira } from '../../data/rooms'
 import { CHECK_IN_TIME, CHECK_OUT_TIME } from '../../utils/dates'
 
@@ -39,11 +40,7 @@ export default function DetailsPage({
       </button>
       <div className="grid gap-10 lg:grid-cols-[1.25fr_.75fr]">
         <section>
-          <img
-            src={room.image}
-            alt={room.name}
-            className="h-[300px] w-full rounded-2xl object-cover sm:h-[490px]"
-          />
+          <RoomGallery key={room.id} room={room} />
           <p className="mt-7 text-[10px] uppercase tracking-[.2em] text-muted-light">
             {room.type} / Apo, Abuja
           </p>
@@ -63,7 +60,7 @@ export default function DetailsPage({
             <h2 className="font-display text-2xl">What this residence offers</h2>
             <div className="mt-5 grid gap-6 sm:grid-cols-3">
               {amenityGroups.map((group) => (
-                <div key={group.title} className="border border-black/10 bg-white p-5">
+                <div key={group.title} className="border border-brand/15 bg-surface p-5">
                   <p className="text-[10px] uppercase tracking-[.16em] text-muted-light">
                     {group.title}
                   </p>
@@ -95,7 +92,7 @@ export default function DetailsPage({
           </div>
         </section>
 
-        <aside className="h-fit rounded-2xl border border-black/10 bg-white p-5 sm:p-7 lg:sticky lg:top-6">
+        <aside className="h-fit rounded-2xl border border-brand/15 bg-surface p-5 sm:p-7 lg:sticky lg:top-6">
           <p className="text-[10px] uppercase tracking-[.2em] text-muted-light">Your stay</p>
           <p className="mt-2">
             <span className="font-display text-3xl">{formatNaira(room.rate)}</span>

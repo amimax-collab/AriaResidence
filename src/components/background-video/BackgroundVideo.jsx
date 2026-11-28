@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 
 const VIDEO_URL = 'https://videos.pexels.com/video-files/40807458/17436301_3840_2160_30fps.mp4'
 const POSTER_URL =
-  'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2200&q=85'
+  'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2200&q=85'
 
 /**
  * Renders the looping home page background video.

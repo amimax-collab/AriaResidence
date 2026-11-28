@@ -37,7 +37,7 @@ export default function ConfirmationPage({ booking, room, setView }) {
       </section>
 
       <div className="mt-10 grid gap-6 lg:grid-cols-[1fr_.8fr]">
-        <section className="border border-black/10 bg-white p-6 sm:p-8">
+        <section className="border border-brand/15 bg-surface p-6 sm:p-8">
           <p className="text-[9px] uppercase tracking-[.17em] text-muted">Booking reference</p>
           <p className="mt-1 font-display text-2xl">{booking.reference}</p>
           <div className="mt-6 space-y-5 border-t border-black/10 pt-5 text-sm">
@@ -67,7 +67,7 @@ export default function ConfirmationPage({ booking, room, setView }) {
           </div>
         </section>
 
-        <section className="border border-black/10 bg-white p-6 sm:p-8">
+        <section className="border border-brand/15 bg-surface p-6 sm:p-8">
           <p className="text-[9px] uppercase tracking-[.17em] text-muted">Getting here</p>
           <h2 className="mt-2 font-display text-2xl">Directions</h2>
           <p className="mt-4 text-sm leading-6 text-copy">{address}</p>
@@ -95,7 +95,7 @@ export default function ConfirmationPage({ booking, room, setView }) {
         </section>
       </div>
 
-      <section className="mt-6 border border-black/10 bg-white p-6 sm:p-8">
+      <section className="mt-6 border border-brand/15 bg-surface p-6 sm:p-8">
         <p className="text-[9px] uppercase tracking-[.17em] text-muted">Before you arrive</p>
         <h2 className="mt-2 font-display text-2xl">House rules &amp; regulations</h2>
         <ul className="mt-6 grid gap-x-10 gap-y-4 text-sm leading-6 text-copy md:grid-cols-2">

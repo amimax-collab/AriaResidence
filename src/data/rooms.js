@@ -1,5 +1,8 @@
 ﻿import { nextDay } from '../utils/dates'
 
+const roomPhoto = (photoId) =>
+  `https://images.unsplash.com/photo-${photoId}?auto=format&fit=crop&w=1200&q=85`
+
 export const rooms = [
   {
     id: 'aria-studio',
@@ -9,8 +12,12 @@ export const rooms = [
     beds: 1,
     baths: 1,
     rate: 60000,
-    image:
-      'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85',
+    image: roomPhoto('1618221195710-dd6b41faaea6'),
+    gallery: [
+      roomPhoto('1600566753190-17f0baa2a6c3'),
+      roomPhoto('1616046229478-9901c5536a45'),
+      roomPhoto('1616486338812-3dadae4b4ace'),
+    ],
     note: 'A calm, considered space for one or two.',
     description:
       'One open, well-organised room that brings sleeping, working and relaxing ' +
@@ -24,8 +31,12 @@ export const rooms = [
     beds: 1,
     baths: 1,
     rate: 85000,
-    image:
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85',
+    image: roomPhoto('1600566753190-17f0baa2a6c3'),
+    gallery: [
+      roomPhoto('1600573472591-ee6b68d14c68'),
+      roomPhoto('1600121848594-d8644e57abab'),
+      roomPhoto('1631679706909-1844bbd07221'),
+    ],
     note: 'A comfortable home base with room to settle in.',
     description:
       'A separate bedroom and living area give you space to unwind after a long ' +
@@ -39,8 +50,12 @@ export const rooms = [
     beds: 1,
     baths: 1,
     rate: 105000,
-    image:
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85',
+    image: roomPhoto('1600573472591-ee6b68d14c68'),
+    gallery: [
+      roomPhoto('1616046229478-9901c5536a45'),
+      roomPhoto('1600121848594-d8644e57abab'),
+      roomPhoto('1600210492486-724fe5c67fb0'),
+    ],
     note: 'More room, extra light, and a little more luxury.',
     description:
       'A step up in space and finish for guests who want a little more room to ' +
@@ -54,8 +69,12 @@ export const rooms = [
     beds: 2,
     baths: 2,
     rate: 145000,
-    image:
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85',
+    image: roomPhoto('1616046229478-9901c5536a45'),
+    gallery: [
+      roomPhoto('1600607687939-ce8a6c25118c'),
+      roomPhoto('1600607687920-4e2a09cf159d'),
+      roomPhoto('1600566753086-00f18fb6b3ea'),
+    ],
     note: 'A generous layout for families and friends.',
     description:
       'Two bedrooms and two bathrooms keep everyone comfortable and private, with ' +
@@ -69,8 +88,12 @@ export const rooms = [
     beds: 2,
     baths: 2,
     rate: 165000,
-    image:
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85',
+    image: roomPhoto('1600121848594-d8644e57abab'),
+    gallery: [
+      roomPhoto('1615874694520-474822394e73'),
+      roomPhoto('1541123437800-1bb1317badc2'),
+      roomPhoto('1584622650111-993a426fbf0a'),
+    ],
     note: 'A little extra space for the whole family.',
     description:
       'Made for families, with room for up to five guests, two bathrooms and a ' +
@@ -84,8 +107,12 @@ export const rooms = [
     beds: 3,
     baths: 3,
     rate: 220000,
-    image:
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85',
+    image: roomPhoto('1631679706909-1844bbd07221'),
+    gallery: [
+      roomPhoto('1558882224-dda166733046'),
+      roomPhoto('1493809842364-78817add7ffb'),
+      roomPhoto('1505691938895-1758d7febf'),
+    ],
     note: 'Our most spacious stay, made for special occasions.',
     description:
       'Our largest residence: three bedrooms, three bathrooms and generous living ' +

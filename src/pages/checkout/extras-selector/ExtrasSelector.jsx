@@ -21,7 +21,7 @@ export default function ExtrasSelector({ selectedExtras, setSelectedExtras }) {
         {extras.map((extra) => (
           <label
             key={extra.id}
-            className="flex cursor-pointer items-center justify-between border border-black/10 bg-white p-4"
+            className="flex cursor-pointer items-center justify-between border border-brand/15 bg-surface p-4"
           >
             <span className="flex items-center gap-3">
               <input

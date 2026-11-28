@@ -42,13 +42,13 @@ export default function HomePage({ rooms, onDetails, onReserve, setView }) {
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 pb-16 pt-24 lg:px-10">
           <Reveal className="max-w-3xl">
             <p className="mb-6 flex items-center gap-3 text-[10px] uppercase tracking-[.28em] text-white/75">
-              <span className="h-px w-8 bg-white/70" />
+              <span className="h-px w-8 bg-accent" />
               Aria Residence · Abuja, Nigeria
             </p>
             <h1 className="font-display text-6xl leading-[.98] tracking-[-.055em] sm:text-8xl">
               Come in.
               <br />
-              <em className="font-normal">Slow down.</em>
+              <em className="font-normal text-accent">Slow down.</em>
             </h1>
             <p className="mt-7 max-w-md text-sm leading-7 text-white/80 sm:text-base">
               A private place to land, breathe, and feel at home in Abuja.
@@ -59,8 +59,8 @@ export default function HomePage({ rooms, onDetails, onReserve, setView }) {
                   document.getElementById('residences')?.scrollIntoView({ behavior: 'smooth' })
                 }
                 className={`
-            rounded-full bg-white px-7 py-4 text-xs text-brand transition
-            duration-300 hover:-translate-y-1 hover:bg-sage
+            rounded-full bg-accent px-7 py-4 text-xs text-ink transition
+            duration-300 hover:-translate-y-1 hover:bg-sand
           `}
               >
                 Explore residences <span className="ml-3">-&gt;</span>
@@ -70,7 +70,7 @@ export default function HomePage({ rooms, onDetails, onReserve, setView }) {
                   document.getElementById('location')?.scrollIntoView({ behavior: 'smooth' })
                 }
                 className={`
-            rounded-full border border-white/60 px-7 py-4 text-xs text-white
+            rounded-full border border-accent/70 px-7 py-4 text-xs text-white
             transition duration-300 hover:-translate-y-1 hover:bg-white/10
           `}
               >

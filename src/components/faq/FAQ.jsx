@@ -9,7 +9,7 @@ import SectionLabel from '../section-label/SectionLabel'
 export default function FAQ({ compact = false, paid = false }) {
   const items = paid ? confirmedFaq : generalFaq
   return (
-    <section className={compact ? 'mt-10' : 'bg-white px-5 py-16 sm:py-20'}>
+    <section className={compact ? 'mt-10' : 'bg-paper px-5 py-16 sm:py-20'}>
       <div className={compact ? '' : 'mx-auto max-w-4xl'}>
         <SectionLabel>A few helpful details</SectionLabel>
         <h2 className="mt-2 font-display text-3xl sm:text-4xl">Frequently asked questions</h2>

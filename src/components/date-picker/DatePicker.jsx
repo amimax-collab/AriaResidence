@@ -67,7 +67,7 @@ export default function DatePicker({ roomId, checkIn, checkOut, setCheckIn, setC
   }
 
   return (
-    <div className="mt-6 rounded-2xl border border-black/10 bg-white p-5 sm:p-6">
+    <div className="mt-6 rounded-2xl border border-brand/15 bg-surface p-5 sm:p-6">
       <div className="flex items-center justify-between">
         <button
           type="button"

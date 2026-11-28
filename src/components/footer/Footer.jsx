@@ -1,3 +1,5 @@
+import BrandMark from '../brand-mark/BrandMark'
+
 /**
  * Renders the site footer and page navigation links.
  * @param {object} props Page navigation callback.
@@ -12,11 +14,16 @@ export default function Footer({ setView }) {
             sm:justify-between lg:px-5
           `}
       >
-        <div>
-          <span className="font-display text-3xl tracking-[-.07em]">aria</span>
-          <p className="mt-2 text-[10px] uppercase tracking-[.2em] text-white/55">
-            A softer place to land
-          </p>
+        <div className="flex items-center gap-4">
+          <BrandMark className="h-14 w-14 shrink-0" />
+          <div>
+            <span className="font-display text-xl uppercase tracking-[.14em] text-paper">
+              The Aria Residence
+            </span>
+            <p className="mt-2 text-[10px] uppercase tracking-[.2em] text-paper/65">
+              Abuja, Nigeria
+            </p>
+          </div>
         </div>
         <div className="flex gap-6 text-xs text-white/75">
           <button onClick={() => setView('stays')}>Residences</button>

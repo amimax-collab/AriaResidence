@@ -39,7 +39,7 @@ export default function GuestReviews() {
         {review ? (
           <div
             className={`
-            mt-9 min-h-56 border border-black/10 bg-white p-7 transition-all
+            mt-9 min-h-56 border border-brand/15 bg-surface p-7 transition-all
             duration-700 sm:p-10
           `}
             aria-live="polite"

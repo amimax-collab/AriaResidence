@@ -37,7 +37,7 @@ export default function ContactPage({ sent, setSent }) {
             href={mapUrl}
             target="_blank"
             rel="noreferrer"
-            className="block border border-black/10 bg-white p-6 transition hover:border-brand"
+            className="block border border-brand/15 bg-surface p-6 transition hover:border-accent"
           >
             <p className="text-[9px] uppercase tracking-[.17em] text-muted-light">Visit</p>
             <p className="mt-3 max-w-sm text-sm leading-6">{address}</p>
@@ -46,7 +46,7 @@ export default function ContactPage({ sent, setSent }) {
             </span>
           </a>
           <div className="grid gap-4 sm:grid-cols-2">
-            <a href={`tel:${phone}`} className="border border-black/10 bg-white p-5">
+            <a href={`tel:${phone}`} className="border border-brand/15 bg-surface p-5">
               <p className="text-[9px] uppercase tracking-[.17em] text-muted-light">Call us</p>
               <p className="mt-2 text-sm">{phone}</p>
             </a>
@@ -54,12 +54,12 @@ export default function ContactPage({ sent, setSent }) {
               href={`https://wa.me/${whatsapp}`}
               target="_blank"
               rel="noreferrer"
-              className="border border-black/10 bg-white p-5"
+              className="border border-brand/15 bg-surface p-5"
             >
               <p className="text-[9px] uppercase tracking-[.17em] text-muted-light">WhatsApp</p>
               <p className="mt-2 text-sm">Message Aria Residence</p>
             </a>
-            <div className="border border-black/10 bg-white p-5">
+            <div className="border border-brand/15 bg-surface p-5">
               <p className="text-[9px] uppercase tracking-[.17em] text-muted-light">Email</p>
               {email ? (
                 <a className="mt-2 block text-sm underline" href={`mailto:${email}`}>
@@ -69,7 +69,7 @@ export default function ContactPage({ sent, setSent }) {
                 <p className="mt-2 text-sm text-muted">Email details coming soon</p>
               )}
             </div>
-            <div className="border border-black/10 bg-white p-5">
+            <div className="border border-brand/15 bg-surface p-5">
               <p className="text-[9px] uppercase tracking-[.17em] text-muted-light">Instagram</p>
               {instagram ? (
                 <a
@@ -86,7 +86,7 @@ export default function ContactPage({ sent, setSent }) {
             </div>
           </div>
         </section>
-        <form onSubmit={sendMessage} className="border border-black/10 bg-white p-6 sm:p-8">
+        <form onSubmit={sendMessage} className="border border-brand/15 bg-surface p-6 sm:p-8">
           <p className="text-[10px] uppercase tracking-[.18em] text-muted-light">Send an enquiry</p>
           <h2 className="mt-2 font-display text-3xl">How can we help?</h2>
           {sent && (

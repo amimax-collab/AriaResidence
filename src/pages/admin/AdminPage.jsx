@@ -46,7 +46,7 @@ export default function AdminPage({ setView }) {
           ],
           ['Blocked dates', blockedRanges.length],
         ].map(([label, value]) => (
-          <div key={label} className="border border-black/10 bg-white p-6">
+          <div key={label} className="border border-brand/15 bg-surface p-6">
             <p className="text-xs text-muted">{label}</p>
             <p className="mt-3 font-display text-3xl">{value}</p>
           </div>
@@ -60,7 +60,7 @@ export default function AdminPage({ setView }) {
             {bookings.map((booking) => (
               <article
                 key={booking.reference}
-                className="border border-black/10 bg-white p-4 text-sm"
+                className="border border-brand/15 bg-surface p-4 text-sm"
               >
                 <strong>{booking.name}</strong> &middot;{' '}
                 {rooms.find((residence) => residence.id === booking.roomId)?.name}
@@ -70,7 +70,7 @@ export default function AdminPage({ setView }) {
               </article>
             ))}
             {!bookings.length && (
-              <p className="border border-black/10 bg-white p-5 text-sm">No bookings yet.</p>
+              <p className="border border-brand/15 bg-surface p-5 text-sm">No bookings yet.</p>
             )}
           </div>
         </section>
@@ -79,7 +79,7 @@ export default function AdminPage({ setView }) {
           <h2 className="font-display text-2xl">Block dates</h2>
           <form
             onSubmit={handleAddBlockedRange}
-            className="mt-4 space-y-4 border border-black/10 bg-white p-5"
+            className="mt-4 space-y-4 border border-brand/15 bg-surface p-5"
           >
             <select
               value={selectedRoomId}
